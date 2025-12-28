@@ -1,0 +1,702 @@
+
+
+/* start sec 1 */
+
+body{
+    margin: 8px;
+}
+.sectiononehome{
+    background-image: url(../img/banner-bg.jpg);
+    width: 100%;
+    
+    color: white;
+    border-bottom-left-radius: 150px;
+    border-bottom-right-radius: 150px;
+    
+    
+}
+.sectiononehome .header{
+        width: 98%;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+   
+    background-color: #008af8;
+    
+    z-index: 10000;
+    
+}
+.sectiononehome .header .logo{
+        
+    width:25%;
+    display: flex;
+    justify-content: center;
+}
+.sectiononehome .header .list{
+    width: 70%;
+    height: 80%;
+    
+}
+.sectiononehome .header .list ul{
+    padding-right: 20px;
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    height: 100%;
+    
+}
+.header .list ul li{
+    margin-left: 30px;
+    padding: 5px 18px;
+    
+}
+
+ .l1{
+    background-color: #008af8;
+    padding: 5px 18px;
+    border-radius: 30px;
+    
+}
+.l5{
+    background-color:rgb(238, 98, 107) ;
+    padding: 5px 1px;
+    border-radius: 30px;
+}
+.l2:hover , .l3:hover , .l4:hover{
+    background-color: #008af8;
+    padding: 5px 18px;
+    border-radius: 30px;
+}
+
+.content{
+    width: 100%;
+    height: 80%;
+    padding: 225px 0;
+    display: flex;
+    justify-content: space-around;
+    
+
+}
+.contentleft{
+    width: 50%;
+    margin-left: 30px;
+}
+.contentleft h6{
+    text-transform: uppercase;
+}
+.contentleft h1{
+    text-transform: uppercase;
+    font-weight: 900;
+    position: relative;
+    height: 50px;
+}
+.contentleft h1::after{
+    content: "";
+    background-image: url(../img/caption-dec.png);
+    width: 170px;
+    height: 12px;
+    position: absolute;
+    left: 105px;
+    bottom: -2px;
+}
+.contentleft p{
+    line-height: 2;
+}
+.contentright{
+    width: 300px;
+    height: 350px;
+    position: relative;
+}
+.contentright img{
+    border-radius: 30px;
+    width: 100%;
+    height: 100%;
+}
+.contentright .one{
+        font-size: 20px;
+    font-weight: 600;
+    padding: 2px 16px;
+    background-color: #008af8;
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    border-radius: 30px;
+
+}
+.contentright .two{
+    font-size: larger;
+    background-color: rgb(238, 98, 107);
+    width: 90px;
+    height: 90px;
+    text-align: center;
+    font-weight: 900;
+    font-size: 25px;
+    
+    border-radius: 50%;
+    padding: 20px;
+    position: absolute;
+    bottom: -30px;
+    left: -15px;
+}
+.contentleft form {
+    position: relative;
+}
+.contentleft form input{
+        height: 50px;
+    width: 400px;
+    padding: 20px;
+    border-radius: 30px;
+    border: none;
+}
+.contentleft form button{
+    height: 50px;
+    width: 150px;
+    border-radius: 30px;
+    border: none;
+    background-color: rgb(238, 98, 107);
+    position: absolute;
+    right: 10px;
+    color: white;
+}
+.contentleft form button:hover{
+    background-color: #008af8;
+}
+/* end sec 1 */
+.sec1b .row{
+    position: relative;
+    bottom: 80px;
+    text-align: center;
+}
+.sec1b .row .parent{
+    width: 23%;
+    background-color: white;
+    padding: 0;
+    margin: 0 auto;
+    border-radius: 25px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.303);
+}
+.sec1b .row .parent .item .img{
+    height: 84px;
+    background-color: #008af8;
+    border-radius: 50%;
+    width: 84px;
+    margin: 0px auto;
+}
+.sec1b .row .parent .item{
+    padding: 35px;
+}
+.sec1b .row .parent .item img{
+    
+    padding: 20px;
+    
+}
+.sec1b .row .parent  a{
+    text-decoration: none;
+    color: black;
+}
+.sec1b .row .parent .item h4{
+        font-size: 20px;
+    margin-top: 5px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+.sec1b .row .parent:hover .img{
+    background-color: rgb(238, 98, 107);
+    /* cursor: pointer; */
+
+}
+
+.sectiontwo .row{
+    margin: 120px 0;
+}
+.sectiontwo .row .h{
+    text-align: start;
+    font-weight: 700;
+    margin: 70px 0;
+}
+.sectiontwo .row .h h1{
+    font-weight: inherit;
+    margin-top: 20px;
+}
+.sectiontwo .row .h span{
+    text-transform: uppercase;
+    color: red;
+}
+.sectiontwo .row .a{
+    text-align: end;
+    position: relative;
+    margin: 70px 0;
+}
+.sectiontwo .row .a a{
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 100px;
+    padding: 10px 20px;
+    background-color: rgb(238, 98, 107);
+    border-radius: 30px;
+    
+}
+
+.sectiontwo .row .a a:hover{
+    background-color: #008af8;
+}
+.sectiontwo .col-3 .item{
+        background-color: #eee;
+    border-radius: 25px;
+}
+.sectiontwo .col-3:hover .item .bottom h4 {
+    color: #008af8;
+}
+.sectiontwo .col-3:hover .item .bottom a{
+    background-color: #008af8;
+    
+}
+.sectiontwo .row .col-3 img{
+    width: 100%;
+    border-radius: 25px;
+}
+
+.sectiontwo .row .col-3 .top {
+    position: relative;
+}
+.sectiontwo .row .col-3 .top span{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #008af8;
+    padding: 5px 15px;
+    border-radius: 10px;    
+    width: 60px;
+}
+.sectiontwo .row .col-3 .bottom{
+        text-align: start;
+    position: relative;
+    padding: 25px;
+}
+.sectiontwo .row .col-3 .bottom a{
+    position: absolute;
+    right: 5px;
+    bottom: 35px;
+    background-color: rgb(238, 98, 107);
+    padding: 10px;
+    border-radius: 50%;
+    height: 43px;
+    width: 43px;
+    text-align: center;
+    color: white;
+}
+.sectiontwo .row .col-3 .bottom h4{
+    font-size: 20px
+}
+
+
+
+
+.sectionthree{
+    background-color: #eee;
+    border-radius: 110px;
+}
+.sectionthree .row{
+    padding:  0 0 120px 0;
+}
+.sectionthree .row .tl{
+text-align: left;
+margin: 70px 0;
+}
+.sectionthree .row .tl h6{
+    text-transform: uppercase;
+    color: #ee626b;
+    font-weight: 700;
+}
+.sectionthree .row .tl h2{
+    text-transform: capitalize;
+    font-weight: 800;
+}
+
+.sectionthree .row .tr{
+    text-align: end;
+    margin: 70px 0;
+}
+.sectionthree .row .tr span{
+    background-color: #ee626b;
+    padding: 10px 20px;
+    border-radius: 30px;
+    color: white;
+}
+.sectionthree .row .tr span:hover{
+    background-color: #008af8;
+}
+.sectionthree .row .col-2{
+    width: 15%;
+    margin: 8px;
+    background-color: white;
+    border-radius: 25px;
+    text-align: center;
+
+}
+.sectionthree .row .col-2 img{
+    width: 100%;
+    border-radius: 10px;
+
+}
+.sectionthree .row .col-2 p{
+    margin: 23px 0 0 0;
+}
+.sectionthree .row .col-2 h3{
+    font-size: 18px;
+    font-weight: 700;
+}
+.sectionthree .row .col-2:hover .btnsec3{
+    background-color: #008af8;
+}
+.sectionthree .row .col-2 button{
+    border: none;
+    background-color: #ee626b;
+    padding: 7px 20px;
+    border-radius: 30px;
+    color: white;
+    position: relative;
+    top: 15px;
+}
+.sec3item:hover h3 {
+    color: #008af8;
+}
+
+.sectionfour .col-12 {
+    text-align: center;
+    margin: 120px 0 60px;
+}
+.sectionfour .col-12 h6{
+    text-transform: uppercase;
+    color: #ee626b;
+    font-weight: 700;
+}
+.sectionfour .col-12 h3{
+    font-weight: 800;
+}
+
+.sectionfour .col-2{
+    flex-grow: 1;
+    background-color: #008af8;
+    padding: 0;
+    margin: 12px;
+    border-radius: 25px;
+}
+.sectionfour .col-2 p{
+    text-align: center;
+    color: white;
+    margin: 20px 0;
+}
+.sectionfour .col-2 img{
+    width: 100%;
+    border-radius: 25px;
+}
+
+.sectionfive{
+    margin: 120px 0;
+}
+.sectionfive .container{
+    display: flex;
+    justify-content: space-between;
+}
+.sectionfive .col-6{
+    width: 45%;
+
+    padding: 80px;
+    background-color: #eee;
+    border-radius: 50px;
+}
+.sectionfive .col-6 h6{
+    text-transform: uppercase;
+    color: #ee626b;
+    font-weight: 700;
+}
+.sectionfive .col-6 p{
+    margin: 30px 0;
+}
+.sectionfive .col-6 h1{
+    font-weight: 700;
+    margin: 20px 0;
+
+}
+.sectionfive .col-6 h1 span{
+    color: #008af8;
+}
+.sectionfive .col-6 input{
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    margin-top: 30px;
+}
+.btn1{
+        position: absolute;
+    right: 110px;
+    background-color: #ee626b;
+    color: white;
+    text-transform: uppercase;
+}
+.btn1:hover, .show:hover{
+    background-color: #008af8;
+}
+
+.show{
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    background-color: #ee626b;
+    color: white;
+    text-transform: uppercase;
+}
+.br{
+    height: 480px;
+    position: relative;
+    top:  80px;
+}
+.footer{
+    text-align: center;
+    height: 98px;
+    background-image: url(../img/footer-bg.jpg);
+    position: relative;
+    top: 20px;
+    width: 96%;
+    border-radius: 140px 140px 0 0;
+    margin: 0 auto;
+}
+.footer p{
+    padding-top: 30px;
+    color: white;
+    font-size: 20px;
+}
+.footer p a{
+    color: white;
+    text-decoration: none;
+}
+.footer p a:hover{
+    color: aquamarine;
+}
+@media (max-width:769px) {
+    .sectiononehome .list{
+        display: none;
+    }
+    .sectiononehome .logo{
+        margin: 0 auto;
+    }
+    .sectiononehome .content{
+        display: block;
+        padding: 120px 0;
+
+    }
+    .sectiononehome .contentleft{
+        text-align: center;
+        width: 75%;
+        margin: 0 auto;
+    }
+    .sectiononehome .contentleft p{
+        margin: 30px 0;
+    }
+    .sectiononehome .contentleft form input{
+        width: 100%;
+        padding-right: 30px;
+    }
+    .sectiononehome .contentleft form button{
+        top: 0;
+        right: 10px;
+    }
+    .sectiononehome .contentright{
+        width: 75%;
+        margin: 20px auto;
+        height: 500px;
+    }
+    .sec1b{
+        width: 75%;
+        margin:0 auto;
+    }
+    .sec1b .row {
+        display: block;
+    }
+    .sec1b .row .parent{
+        width: 100%;
+        margin-bottom: 25px;
+    }
+    .sectiontwo{
+        width: 75%;
+        margin: 0 auto;
+    }
+    .sectiontwo .row .a{
+        display: none;
+    }
+    
+    .sectiontwo .row .h{
+        width: 100%;
+    }
+    .sectiontwo .row .col-3{
+        display: block;
+        width: 100%;
+    }
+    .sectionthree .row{
+        width: 100%;
+        margin:0 ;
+
+    }
+    .sectionthree .container{
+        margin: 0 auto;
+    }
+    .sectionthree .row .tr{
+        display: none;
+
+    }
+    .sectionthree .row .tl{
+        width: 100%;
+        text-align: center;
+
+    }
+    .sectionthree .row .col-2{
+        width: 46%;
+        padding: 0;
+        margin-bottom: 20px;
+       
+    }
+    .sectionfour .col-2{
+        flex-grow: 0;
+        width: 45%;
+    }
+    .sectionfive .container{
+        display:block;
+
+    }
+    .sectionfive .container .col-6{
+        width: 100%;
+        padding: 30px;
+    }
+    .sectionfive .container h1{
+        margin: 40px 0;
+    }
+    .sectionfive .container .br input[type="email"]{
+        width: 100%;
+        display: block;
+        margin-top: 30px;
+    }
+    .btn1{
+        width: 57%;
+    }
+    
+    
+    .footer p{
+        font-size: 16px;
+         width: 75%;
+        margin: 0 auto;
+    }
+
+}
+@media (min-width:770px)and (max-width:992px) {
+    .sectiononehome .content{
+        display: block;
+        padding: 120px 0;
+
+    }
+    .sectiononehome .contentleft{
+        text-align: center;
+        width: 75%;
+        margin: 0 auto;
+    }
+    .sectiononehome .contentleft p{
+        margin: 30px 0;
+    }
+    .sectiononehome .contentleft form input{
+        width: 100%;
+        padding-right: 30px;
+    }
+    .sectiononehome .contentleft form button{
+        top: 0;
+        right: 0;
+    }
+    .sectiononehome .contentright{
+        width: 75%;
+        margin: 20px auto;
+        height: 700px;
+    }
+    .sec1b{
+        width: 75%;
+        margin:0 auto;
+    }
+    .sec1b .row .parent{
+        width: 46%;
+        margin: 10px;
+    }
+    .sectiontwo{
+        width: 75%;
+        margin: 0 auto;
+    }
+    .sectiontwo .row .a{
+        display: none;
+    }
+    
+    .sectiontwo .row .h{
+        width: 100%;
+    }
+    .sectiontwo .row .col-3{
+        display: block;
+        width: 50%;
+        margin-bottom: 20px;
+    }
+    .sectiontwo .row .col-3{
+        display: block;
+        width: 100%;
+    }
+    .sectionthree .row{
+        width: 100%;
+        margin:0 ;
+
+    }
+    .sectionthree .container{
+        margin: 0 auto;
+    }
+    .sectionthree .row .tr{
+        display: none;
+
+    }
+    .sectionthree .row .tl{
+        width: 100%;
+        text-align: center;
+
+    }
+    .sectionthree .row .col-2{
+        width: 46%;
+        padding: 0;
+        margin-bottom: 20px;
+       
+    }
+    .sectionfour .col-2{
+        flex-grow: 0;
+        width: 46%;
+    }
+    .sectionfive .container{
+        display:block;
+
+    }
+    .sectionfive .container .col-6{
+        width: 100%;
+        padding: 30px;
+    }
+    .sectionfive .container h1{
+        margin: 40px 0;
+    }
+    .sectionfive .container .br input[type="email"]{
+        width: 100%;
+        
+        margin-top: 30px;
+    }
+    .btn1{
+        position: absolute;
+        right: 20px;
+    }
+
+}
